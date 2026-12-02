@@ -6,7 +6,7 @@
 
 ```bash
 mkdir aipe && cd aipe
-git clone https://github.com/hiteshiat1/aipe-labs-repo.git
+git clone https://github.com/aipe-labs-org1/aipe-labs-repo.git
 git clone https://github.com/aipe-labs-org1/aipe-landing-lms.git
 ```
 

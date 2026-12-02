@@ -1,7 +1,7 @@
 # AI Product Engineering Labs (AIPE Labs)
 
 **Tagline:** Build and ship your product in 14 days with Claude and Codex.
-**Repository:** `hiteshiat1/aipe-labs-repo`: the strategy and delivery repo. The site and LMS live in [`aipe-landing-lms`](https://github.com/aipe-labs-org1/aipe-landing-lms) (formerly `aipe-labs-landing-page`).
+**Repository:** `aipe-labs-org1/aipe-labs-repo`: the strategy and delivery repo. The site and LMS live in [`aipe-landing-lms`](https://github.com/aipe-labs-org1/aipe-landing-lms) (formerly `aipe-labs-landing-page`).
 
 ## What we do
 
