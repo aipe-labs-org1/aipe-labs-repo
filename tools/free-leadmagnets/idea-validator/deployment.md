@@ -65,11 +65,10 @@ At the time of this Step 09 report, none of the Step 01–08 work has been commi
       tools/free-leadmagnets/idea-validator/product-brief.md \
       tools/free-leadmagnets/idea-validator/technical-plan.md \
       tools/free-leadmagnets/idea-validator/qa-report.md \
-      tools/free-leadmagnets/idea-validator/deployment.md \
-      tools/free-leadmagnets/idea-validator/launch/skool-build-in-public.md
+      tools/free-leadmagnets/idea-validator/deployment.md
    ```
 
-   All six paths should exist.
+   All five paths should exist.
 
 2. Create the feature branch (name per README):
 
@@ -371,7 +370,7 @@ Phase A (get code on the repo), Phase B (create the Vercel project), Phase C (re
 
 ### Not to be marked complete under any circumstance
 
-- Issue #70 DoD item 11 (Skool build post published) — Ruthwik handoff, post-launch.
+- Issue #70 DoD item 11 (build-in-public post published) — Ruthwik handoff, post-launch.
 - Issue #70 DoD item 12 (X build post published) — Sujay handoff, post-launch.
 - Issue #70 DoD item 13 (Hitesh reviews and approves first demo) — needs a live URL to demo against.
 - Issue #70 DoD item 14 (Learnings captured for the paid boilerplate) — Step 10 output.

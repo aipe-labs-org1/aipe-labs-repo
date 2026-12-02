@@ -2,7 +2,7 @@
 
 Related issue: #6  
 Example type: Demo filled canvas  
-Use case: Skool walkthrough and X content example
+Use case: X content example
 
 ---
 
@@ -96,10 +96,10 @@ Because it gives a simple, structured checklist based on their product stage and
 
 | Assumption | Type | Risk Level | How to test it |
 |---|---|---|---|
-| Builders feel stuck after prototype stage | Problem | High | Ask Skool/X audience what blocks them after prototype |
+| Builders feel stuck after prototype stage | Problem | High | Ask X audience what blocks them after prototype |
 | Builders want a checklist before a full course | Product | Medium | Offer free checklist and track usage/comments |
 | Builders will pay for a more complete OS | Revenue | High | Ask members if they want Notion dashboard/review workflow |
-| X and Skool can reach the audience | Distribution | Medium | Publish 5 X posts and Skool prompt |
+| X can reach the audience | Distribution | Medium | Publish 5 X posts |
 | Checklist can be created quickly | Technical | Low | Build as markdown/Notion first |
 
 ---
@@ -131,7 +131,7 @@ A simple form/checklist where a builder selects product type, stack and stage, t
 - Stack/stage questions
 - Readiness checklist output
 - Copyable tasks
-- Link to AIPE Labs Skool for support
+- Link to AIPE Labs for support
 
 ## Should Have Later
 
@@ -158,7 +158,7 @@ A simple form/checklist where a builder selects product type, stack and stage, t
 | Problem is not painful enough | 2 | Audience strategy suggests this pain is strong |
 | Target user is too broad | 3 | Must focus on AI-assisted builders after prototype |
 | Competitors already solve it well | 3 | There are generic checklists, but few tailored to AI builders |
-| Hard to reach buyers | 2 | X/Skool audience is reachable |
+| Hard to reach buyers | 2 | X audience is reachable |
 | Hard to monetise | 3 | Free checklist likely works; paid OS needs validation |
 | Too complex to build first version | 1 | Markdown/Notion version is simple |
 | Trust/security/privacy concerns | 2 | Low if no code/user data is uploaded initially |
@@ -175,7 +175,7 @@ A simple form/checklist where a builder selects product type, stack and stage, t
 | Willingness to pay | 15 | 9 | Needs validation |
 | Founder/team advantage | 10 | 9 | Strong fit for AIPE Labs expertise |
 | Speed to MVP | 10 | 9 | Can start as checklist/template |
-| Distribution access | 10 | 8 | X and Skool fit well |
+| Distribution access | 10 | 8 | X fits well |
 | Risk level manageable | 5 | 4 | Risks are manageable |
 | **Total** | **100** | **79** | Validate first, then build MVP |
 
@@ -190,11 +190,11 @@ Reason: Strong strategic fit, but willingness to pay needs evidence before build
 
 ## 10. Next 7-Day Plan
 
-Day 1: Publish Skool question: “What blocks you after your AI prototype works locally?”  
+Day 1: Publish X question: “What blocks you after your AI prototype works locally?”  
 Day 2: Publish X post about localhost not being production.  
 Day 3: Interview 3 builders or collect comments.  
 Day 4: Draft free checklist manually.  
-Day 5: Share checklist in Skool and ask for feedback.  
+Day 5: Share checklist on X and ask for feedback.  
 Day 6: Track requests for Notion/GitHub export.  
 Day 7: Decide whether to build the first MVP or keep as template.
 

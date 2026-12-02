@@ -108,7 +108,7 @@ Then open:
 
 **AI Idea Validator** (Issue #70) — `idea-validator/`:
 `product-brief.md`, `technical-plan.md`, `qa-report.md`, `deployment.md`, and
-Skool/X drafts in `launch/`.
+X drafts in `launch/`.
 
 **Founder Launch Checklist** (Track A tool #2) — `launch-checklist/`:
 
@@ -129,4 +129,4 @@ fill quietly:
 |---|---|
 | Analytics | Deferred pending approval and a privacy decision |
 | Email capture | Deferred pending approval and a privacy decision |
-| AIPE Labs / Skool call to action | Decision still pending |
+| AIPE Labs call to action | Decision still pending |

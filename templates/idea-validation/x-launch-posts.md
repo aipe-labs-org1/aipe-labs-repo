@@ -24,9 +24,7 @@ Do not hard-gate the resource with a follow request.
 
 Use a soft CTA:
 
-> I’m sharing the free canvas inside AIPE Labs Skool. Reply “canvas” or join the community if you want to use it.
-
-Replace with actual Skool link once ready.
+> I’m sharing the free canvas. Reply “canvas” and I’ll send it over.
 
 ---
 
@@ -184,7 +182,7 @@ Use it to decide whether your idea should be:
 
 It includes problem definition, ICP, assumptions, competitor snapshot, interviews, MVP boundary and scoring.
 
-Join the Skool community to use it.
+Reply “canvas” to get it.
 
 ---
 
@@ -230,8 +228,7 @@ Sujay should track:
 - Posts published
 - Replies
 - Profile visits
-- Skool clicks
-- Skool joins
+- Link clicks
 - Comments saying “canvas”
 - People sharing idea scores
 - Repeated blockers

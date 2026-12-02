@@ -195,7 +195,7 @@ List the assumptions that must be true for this idea to work.
 |---|---|---|---|
 | Users have this problem often | Problem | High / Medium / Low | Interview 5 target users |
 | Users will pay for a solution | Revenue | High / Medium / Low | Ask pricing/willingness questions |
-| We can reach this audience | Distribution | High / Medium / Low | Test X/Skool/LinkedIn posts |
+| We can reach this audience | Distribution | High / Medium / Low | Test X/LinkedIn posts |
 | Product can be built quickly | Technical | High / Medium / Low | Build small prototype |
 
 Add your own:

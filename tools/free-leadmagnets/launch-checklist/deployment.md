@@ -80,7 +80,7 @@ If the Vercel project does not exist yet, create it once as described in
 - **Blocking:** not committed; no PR; no review; manual checks outstanding
   (clipboard success path, Vercel preview smoke test).
 - Deferred by decision, not blocking: analytics, email capture, and the
-  AIPE Labs / Skool call to action (`product-brief.md` §16).
+  AIPE Labs call to action (`product-brief.md` §16).
 
 ## 6. Production smoke test (Tool #2)
 

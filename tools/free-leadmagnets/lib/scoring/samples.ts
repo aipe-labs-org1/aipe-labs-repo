@@ -43,7 +43,7 @@ const SAMPLE_1: SampleIdea = {
         "Builders will use a stage-and-stack checklist over generic advice; a free checklist can be extended into a paid OS.",
       wtpSignal:
         "Builders already pay £9–£59 for templates and checklists in this space.",
-      distribution: "X and Skool audiences match the ICP tightly.",
+      distribution: "The X audience matches the ICP tightly.",
     },
     selfScores: {
       problemSeverity: 4,

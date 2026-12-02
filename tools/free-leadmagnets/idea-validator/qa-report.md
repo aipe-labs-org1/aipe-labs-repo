@@ -324,10 +324,10 @@ Direct walk-through of the 14-item DoD from the issue body.
 | 5 | UI prototype exists | **DONE** | `app/tools/idea-validator/*` rendered at `/tools/idea-validator` (Step 03 through Step 06). |
 | 6 | Form wired to scoring | **DONE** | Step 05: `handleSubmit` calls `calculateIdeaScore`; result flows to `ResultPanel`. |
 | 7 | Tool can score ≥3 sample ideas | **DONE** | Three samples (`ai-launch-checklist-builder` → 79/Validate, `trialaudit-pharma-etmf` → 85/Build MVP, `writemate-ai-generic-writing` → 33/Pause) verified by dedicated tests. |
-| 8 | Result can be copied / shared to Skool | **DONE** | Step 06: `buildSummary(result)` + `navigator.clipboard.writeText` with fallback textarea. |
+| 8 | Result can be copied / shared | **DONE** | Step 06: `buildSummary(result)` + `navigator.clipboard.writeText` with fallback textarea. |
 | 9 | Local QA passes | **DONE** | This report. All four automated gates green after the a11y fix. |
 | 10 | Deployment checklist or live URL exists | **PENDING — Step 09** | Not started. No deployment attempted. No live URL exists. Marking pending, not done. |
-| 11 | Skool build post published | **PENDING — Ruthwik handoff** | Draft ready at `tools/free-leadmagnets/idea-validator/launch/skool-build-in-public.md` (Step 07). Publishing is Ruthwik's responsibility, post-deployment. |
+| 11 | Build-in-public post published | **PENDING — Ruthwik handoff** | Draft ready under `tools/free-leadmagnets/idea-validator/launch/` (Step 07). Publishing is Ruthwik's responsibility, post-deployment. |
 | 12 | X build post published | **PENDING — Sujay handoff** | Draft ready at `tools/free-leadmagnets/idea-validator/launch/x-announcement.md`, plus `x-demo.md` and `x-thread-outline.md` (Step 07). Publishing is Sujay's responsibility, post-deployment. |
 | 13 | Hitesh reviews and approves first demo | **PENDING — Hitesh handoff** | Awaiting Hitesh review of the deployed URL. No approval evidence in the repository. |
 | 14 | Learnings captured for the paid boilerplate | **PENDING — Step 10** | Not started. Captured after launch feedback lands. |

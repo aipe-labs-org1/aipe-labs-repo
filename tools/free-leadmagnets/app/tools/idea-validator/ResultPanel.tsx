@@ -439,8 +439,7 @@ function PlaceholderPanel() {
         Complete the form and click Calculate to see your result. It will include
         your total score out of 100, an overall verdict, per-category breakdown,
         your strongest and weakest areas, three recommended next actions, and a
-        copyable summary you can share with a co-founder or paste into Skool or
-        X.
+        copyable summary you can share with a co-founder.
       </p>
 
       <div className="mt-6 flex flex-col gap-4 rounded-lg bg-slate-50 p-5 sm:flex-row sm:items-center sm:justify-between">

@@ -35,7 +35,7 @@ It is not an audit, and the shared report says so.
 
 - AI-assisted builders and founders about to launch a web app, mobile app, API,
   AI product, marketplace, or SaaS.
-- Readers of AIPE Labs content (Skool, X) looking for a practical pre-launch
+- Readers of AIPE Labs content (X) looking for a practical pre-launch
   check.
 - People who receive a shared report from a founder.
 
@@ -272,7 +272,7 @@ purchase.
 |---|---|
 | Analytics | **Deferred** pending approval and a privacy decision. Nothing is tracked today. |
 | Email capture | **Deferred** pending approval and a privacy decision. No lead form exists. |
-| AIPE Labs / Skool call to action | **Decision still pending.** No call to action exists today; the only link is the shared report's "Run the checklist for your product". |
+| AIPE Labs call to action | **Decision still pending.** No call to action exists today; the only link is the shared report's "Run the checklist for your product". |
 
 Also deferred (from the content audit, not scheduled): coverage for email
 deliverability, infrastructure account security, cost guardrails, common web

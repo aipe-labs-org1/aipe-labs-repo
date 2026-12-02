@@ -27,10 +27,9 @@ This folder contains the complete Issue #6 delivery package:
 
 | File | Purpose | Audience |
 |---|---|---|
-| `free-ai-idea-validation-canvas.md` | Free lead magnet members can use immediately | Skool members and X audience |
+| `free-ai-idea-validation-canvas.md` | Free lead magnet members can use immediately | X audience |
 | `premium-idea-validation-os-scope.md` | Future paid Notion/template product scope | Internal team and future buyers |
-| `example-filled-saas-idea.md` | Completed demo example | Skool members and launch content |
-| `skool-post.md` | Skool launch post | Ruthwik |
+| `example-filled-saas-idea.md` | Completed demo example | X audience and launch content |
 | `x-launch-posts.md` | X launch copy | Sujay |
 
 ---
@@ -75,9 +74,9 @@ It may include:
 
 ---
 
-## How This Is Used In Skool
+## How This Is Used
 
-Ruthwik should publish the free canvas as a Skool post and ask members to reply with:
+Publish the free canvas on X and ask people to reply with:
 
 1. Their idea
 2. Their target user
@@ -107,7 +106,6 @@ Issue #6 is complete when:
 
 - Free canvas is drafted
 - Premium version scope is drafted
-- Skool post is drafted
 - X posts are drafted
 - Example idea is filled in as demo
 - Hitesh has reviewed and approved

@@ -36,7 +36,7 @@ AI Idea Validator helps builders decide whether an idea is worth:
 - Researching further
 - Pausing or reshaping
 
-The tool is the interactive version of the AI Idea Validation Canvas. It is the first free public AIPE Labs tool and is intended to become live proof that AIPE Labs helps builders move from idea → validation → product direction, distributed through Skool and X.
+The tool is the interactive version of the AI Idea Validation Canvas. It is the first free public AIPE Labs tool and is intended to become live proof that AIPE Labs helps builders move from idea → validation → product direction, distributed through X.
 
 Non-goals for v0:
 
@@ -55,7 +55,7 @@ Primary users (from Issue #70):
 
 Secondary users:
 
-- Skool members who are looking for a practical first exercise inside AIPE Labs.
+- Community members who are looking for a practical first exercise inside AIPE Labs.
 - X visitors landing on the tool from a build-in-public post.
 
 ## 4. Core User Journey
@@ -75,7 +75,7 @@ From Issue #70, extended with the minimum interaction detail needed to build v0:
 11. Tool calculates a 100-point score deterministically.
 12. Tool returns a verdict: Build MVP, Validate with landing page/interviews, Research more, or Pause or reshape.
 13. Tool shows the category breakdown, strongest areas, weakest areas, and the recommended next three actions.
-14. User can copy a plain-text summary to paste into Skool.
+14. User can copy a plain-text summary to paste elsewhere.
 15. User can edit their answers and recalculate, or reset and start again.
 
 ## 5. MVP Scope
@@ -98,7 +98,7 @@ From Issue #70, extended with the minimum interaction detail needed to build v0:
 - Landing / intro section that explains the tool
 - Submit / calculate button
 - Result section with total score, verdict, category breakdown, strongest and weakest areas, top three next actions
-- Copyable summary for pasting into Skool
+- Copyable summary for pasting elsewhere
 - Reset / start again button
 - Example idea button that pre-fills sample data
 - Mobile-friendly layout
@@ -192,7 +192,7 @@ Examples:
 
 The total is the sum of all eight category points, rounded to the nearest integer. Score range: 0–100.
 
-The formula is deterministic, transparent, and easy to explain in a Skool post. It is intentionally not weighted by qualitative text length — qualitative fields exist for the builder's own thinking and for the copyable summary, not to influence the score.
+The formula is deterministic, transparent, and easy to explain in a post. It is intentionally not weighted by qualitative text length — qualitative fields exist for the builder's own thinking and for the copyable summary, not to influence the score.
 
 ## 9. Verdict Logic
 
@@ -249,7 +249,7 @@ Reused verbatim from `templates/idea-validation/example-filled-saas-idea.md` so 
 - Current alternatives: Generic ChatGPT checklists, YouTube tutorials, scattered launch checklists, advanced DevOps/SRE guides.
 - Biggest assumptions: Builders will use a stage-and-stack checklist over generic advice; a free checklist can be extended into a paid OS.
 - Willingness-to-pay signal: Builders already pay £9–£59 for templates and checklists in this space.
-- Distribution access: X and Skool audiences match the ICP tightly.
+- Distribution access: The X audience matches the ICP tightly.
 
 Self-scores:
 
@@ -301,9 +301,9 @@ The v0 is a success when:
 - The score, verdict, and reasoning are transparent enough that the user can explain them to someone else.
 - The tool works end-to-end on a mobile phone.
 - At least three sample ideas produce three different verdicts across the four bands.
-- The copyable summary can be pasted into a Skool comment without editing.
+- The copyable summary can be pasted into a comment without editing.
 - Hitesh approves the first public demo.
-- At least ten Skool members or X respondents use the tool and share their verdict.
+- At least ten X respondents use the tool and share their verdict.
 - No secrets, no API keys, and no external dependencies are required to run the tool.
 
 ## 13. Definition of Done
@@ -319,10 +319,10 @@ From Issue #70, verbatim (14 items). Owner column added.
 | 5 | UI prototype exists | Engineer |
 | 6 | Form is wired to scoring | Engineer |
 | 7 | Tool can score at least three sample ideas | Engineer |
-| 8 | Result can be copied / shared to Skool | Engineer |
+| 8 | Result can be copied / shared | Engineer |
 | 9 | Local QA passes | Engineer |
 | 10 | Deployment checklist or live URL exists | Engineer, Sujay |
-| 11 | Skool build post is published | Ruthwik |
+| 11 | Build-in-public post is published | Ruthwik |
 | 12 | X build post is published | Sujay |
 | 13 | Hitesh reviews and approves first demo | Hitesh |
 | 14 | Learnings are captured for the paid boilerplate | Engineer, Hitesh |
@@ -332,12 +332,12 @@ Items 11, 12, and 13 sit outside the engineering delivery. The engineer supplies
 ## 14. Product Assumptions
 
 1. Users are honest with their self-scores. The tool does not attempt to detect optimism bias; the copyable summary is designed to be shared publicly, which itself creates mild honesty pressure.
-2. A 1–5 self-score plus qualitative context is enough for v0. If Skool feedback shows users want AI-assisted scoring, that becomes a v1 candidate.
+2. A 1–5 self-score plus qualitative context is enough for v0. If user feedback shows users want AI-assisted scoring, that becomes a v1 candidate.
 3. Client-side scoring is sufficient. No backend is required for v0. Deployment is on Vercel with no environment variables.
 4. Deterministic verdict bands are more useful than probabilistic recommendations at this stage. Builders trust a transparent formula more than a black-box score.
 5. The tool sits inside a single Next.js application at `tools/free-leadmagnets/`. The other two Track A tools (Founder Launch Checklist, GitHub Issue Generator) will later live as sibling routes in the same app.
 6. Every scoring rule, verdict boundary, and next-action prompt lives in one file (`lib/scoring/`) so the model can be tuned without touching the UI. This preserves the "make it easy to modify later" requirement.
 7. The existing `templates/idea-validation/*` files are not modified. They remain the canonical written asset. The tool references them but does not replace them.
-8. The example idea is intentionally reused from the existing filled canvas so the Skool audience recognises it from the earlier lead magnet.
+8. The example idea is intentionally reused from the existing filled canvas so the audience recognises it from the earlier lead magnet.
 9. Launch content for the tool lives at `tools/free-leadmagnets/idea-validator/launch/`, separate from the earlier canvas launch content at `templates/idea-validation/`. The two launches address different assets and should not be conflated.
 10. The scoring formula and verdict bands may be revised after real-user feedback. Any change is a follow-up issue, not a silent tweak.

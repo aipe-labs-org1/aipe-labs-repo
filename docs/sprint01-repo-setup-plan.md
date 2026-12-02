@@ -2,8 +2,8 @@
 
 ## Folder structure
 - /docs — positioning doc, manifesto, FAQ
-- /content — X post drafts, Skool post drafts (source of truth before publishing)
-- /assets — Notion/Skool asset exports, checklist PDFs
+- /content — X post drafts (source of truth before publishing)
+- /assets — Notion asset exports, checklist PDFs
 - /tracking — tracking/analytics sheet
 - /.github — issue templates, PR template, labels
 

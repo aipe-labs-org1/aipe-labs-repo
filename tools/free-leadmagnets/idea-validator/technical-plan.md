@@ -524,7 +524,7 @@ Sample ideas live in `lib/scoring/samples.ts` as fully-typed `IdeaValidationInpu
 
 | # | Working title | Source | Target verdict band | Reason for choosing it |
 |---:|---|---|---|---|
-| 1 | AI Launch Checklist Builder | Verbatim qualitative from `templates/idea-validation/example-filled-saas-idea.md`; self-scores `4,5,3,3,5,5,3,4` | Validate with landing page/interviews (79) | Continuity with the existing lead magnet; recognisable to Skool members. Locked by product-brief §11. |
+| 1 | AI Launch Checklist Builder | Verbatim qualitative from `templates/idea-validation/example-filled-saas-idea.md`; self-scores `4,5,3,3,5,5,3,4` | Validate with landing page/interviews (79) | Continuity with the existing lead magnet; recognisable to existing audience. Locked by product-brief §11. |
 | 2 | To be authored in Step 04 — pharma clinical-trial compliance tool | New | Build MVP (target 82–88) | Exercises the top band. Narrow ICP, strong pain, high WTP, real distribution constraint (justifies not being a 100). |
 | 3 | To be authored in Step 04 — generic "AI content assistant for everyone" | New | Pause or reshape (target 25–35) | Exercises the bottom band. Broad ICP, weak differentiation, low WTP, crowded alternatives. |
 | 4 (optional stretch) | To be authored in Step 04 — small-town restaurant menu translator | New | Research more (target 45–55) | Fills the mid-low band for QA completeness. Skippable if time-boxed. |
@@ -722,10 +722,10 @@ Each DoD item is anchored to the step that fulfils it.
 | 5 | UI prototype exists | Step 03 | `npm run dev` shows the form |
 | 6 | Form wired to scoring | Step 05 | Submit yields a `IdeaValidationResult` |
 | 7 | Tool can score ≥3 sample ideas | Step 04 (samples) + Step 05 (Load example) | Vitest + manual QA in Step 08 |
-| 8 | Result can be copied / shared to Skool | Step 06 | Copy button + formatted summary text |
+| 8 | Result can be copied / shared | Step 06 | Copy button + formatted summary text |
 | 9 | Local QA passes | Step 08 | `qa-report.md` with `npm run build` and `npm test` output |
 | 10 | Deployment checklist or live URL exists | Step 09 | `deployment.md` |
-| 11 | Skool build post published | Handoff (Ruthwik) | Draft ready in Step 07 |
+| 11 | Build-in-public post published | Handoff (Ruthwik) | Draft ready in Step 07 |
 | 12 | X build post published | Handoff (Sujay) | Draft ready in Step 07 |
 | 13 | Hitesh reviews and approves first demo | Handoff (Hitesh) | Comment on #70 |
 | 14 | Learnings captured for paid boilerplate | Step 10 | `launch-checklist.md` learnings section |
@@ -775,17 +775,15 @@ Implement `ResultPanel.tsx` per §11. Deliverables:
 
 Acceptance: the panel renders correctly for Samples #1, #2, #3; the copy summary matches the format in §11.
 
-### Step 07 — Skool + X content
+### Step 07 — X content
 
-Create five Markdown drafts under `tools/free-leadmagnets/idea-validator/launch/`:
+Create three Markdown drafts under `tools/free-leadmagnets/idea-validator/launch/`:
 
-- `skool-build-in-public.md`
-- `skool-feedback-request.md`
 - `x-announcement.md`
 - `x-demo.md`
 - `x-thread-outline.md`
 
-Tone matches the existing `templates/idea-validation/skool-post.md` and `x-launch-posts.md`. No hype, practical CTA.
+Tone matches the existing `templates/idea-validation/x-launch-posts.md`. No hype, practical CTA.
 
 Acceptance: files exist and read as review-ready drafts.
 
@@ -834,6 +832,6 @@ Acceptance: file exists and covers all Prompt 10 subsections from Issue #70.
 7. **Clipboard on iOS Safari older than 13.4.** `navigator.clipboard.writeText` requires HTTPS and a user gesture and returns a promise that can reject. The textarea fallback covers older versions; documented in §11.
 8. **The plan wordsmiths eight next-action strings.** Ruthwik should treat the strings in §9.1 as first drafts. Any changes must land in `lib/scoring/calculate.ts` (single source), not scattered across UI files.
 9. **Sample #2 and #3 authoring.** Titles are proposed; the full qualitative text and exact self-scores are Step 04 work. Two risks: (a) the self-scores chosen must actually produce the target verdict band under the deterministic formula — every sample includes an `expectedTotal` in its fixture so tests catch a mistake here; (b) Sample #2's clinical-trial framing should not be read as legal or regulatory advice — safe to caveat as "illustrative" in the intro copy.
-10. **Analytics stay off in v0.** Metrics for the launch checklist (Step 10) will be manually captured from Vercel's built-in view counts and Skool/X's native analytics — no `analytics.md` field-tracking plan for v0.
+10. **Analytics stay off in v0.** Metrics for the launch checklist (Step 10) will be manually captured from Vercel's built-in view counts and X's native analytics — no `analytics.md` field-tracking plan for v0.
 
 None of these are blockers for Step 03.

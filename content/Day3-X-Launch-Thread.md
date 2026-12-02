@@ -29,12 +29,12 @@ We're opening the first cohort now. If you're shipping AI-assisted code and want
 guardrails without slowing down — this is for you.
 
 **6/ (link)**
-Join here: [Skool link]
+Apply here: [cohort link]
 Follow along here on X — we're building in public from Day 1.
 
 ---
 
 ### Notes for Hitesh
 - Swap tweet 4's checklist name if positioning changes before Day 3 review.
-- Tweet 6 needs the final Skool invite link — confirm with Ruthwik before Day 5.
+- Tweet 6 needs the final cohort application link — confirm before Day 5.
 - Keep total thread under ~280 chars per tweet; trim tweet 2/3 if X truncates on mobile preview.
