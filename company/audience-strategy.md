@@ -1,5 +1,7 @@
 # AIPE Labs Audience Strategy
 
+> **Update (Dec 2026):** the audience is now anyone building a product, startup or business, in India, who wants to ship it in 14 days with Claude Code and Codex. See [`../README.md`](../README.md) and `Idea.md`. The wedge and tracks below predate this and are kept for reference; the "demo to production" pain points still apply. Skool is no longer used; X is the discovery channel and the cohort is the product.
+
 ## Status
 
 Version: 1.0  
@@ -12,7 +14,7 @@ Related parent epic: #2
 
 ## Purpose
 
-This document defines the first audience wedge and supporting audience tracks for AI Product Engineering Labs (AIPE Labs). It is the source of truth for how the team talks about the audience across GitHub, Skool, X, Notion templates, playbooks, lead magnets, and future paid products.
+This document defines the first audience wedge and supporting audience tracks for AI Product Engineering Labs (AIPE Labs). It is the source of truth for how the team talks about the audience across GitHub, X, Notion templates, playbooks, lead magnets, and future paid products.
 
 AIPE Labs should not try to speak to everyone at the start. The first 60 to 90 days should focus on one sharp audience: people who can already create an AI-generated prototype, but do not know how to turn it into a real product.
 
@@ -28,7 +30,7 @@ This is the first audience wedge for the community, content, templates and build
 
 - They already believe AI can help them build software.
 - They have felt the pain of getting stuck after the prototype.
-- They are active on X, GitHub, YouTube, Skool and AI-builder communities.
+- They are active on X, GitHub, YouTube and AI-builder communities.
 - They understand the difference between a demo and something real users can use.
 - They need guidance across architecture, deployment, GitHub workflow, security, testing, launch and monetisation.
 - They can later become buyers of templates, reviews, playbooks, cohorts and implementation support.
@@ -222,7 +224,7 @@ A member is showing premium intent when they ask for:
 - Pricing or monetisation guidance.
 - Accountability or cohort support.
 
-These signals should be collected weekly by Ruthwik from Skool and by Sujay from X replies and DMs.
+These signals should be collected weekly by Sujay from X replies and DMs.
 
 ---
 
@@ -242,7 +244,7 @@ The audience will trust AIPE Labs when they see proof, not claims.
 - Launch metrics
 - Honest mistakes and fixes
 - Before/after examples
-- Skool member wins
+- Member wins
 - Templates being used by real people
 
 ---
@@ -272,37 +274,6 @@ The audience will trust AIPE Labs when they see proof, not claims.
 - Build an app in 10 minutes
 
 The phrase “vibe coding” can be used occasionally for reach, but the serious category is **AI product engineering**.
-
----
-
-## Skool Content Mapping
-
-Skool is the depth and accountability channel. The audience strategy should appear in Skool as a member-facing post, not as an internal strategy document.
-
-### Recommended Skool post title
-
-**Who AIPE Labs Is For**
-
-### Skool post angle
-
-AIPE Labs is for builders who are tired of stopping at demos.
-
-You are in the right place if:
-
-- You can generate an app but do not know how to productionise it.
-- Your project works on localhost but is not ready for real users.
-- You are confused about architecture, auth, database, cloud deployment or CI/CD.
-- You want to launch, not just experiment.
-- You want templates, checklists and real build examples.
-
-### Skool introduction prompts
-
-Ask members:
-
-1. What are you building?
-2. Where are you stuck?
-3. Is your product still a prototype, or is it already deployed?
-4. What do you want to ship in the next 30 days?
 
 ---
 
@@ -393,8 +364,7 @@ AIPE Labs is where we build the second part.
 
 ### Ruthwik
 
-- Use this file to draft the Skool About page, welcome post and onboarding questions in issue #16.
-- Track Skool introductions and member blockers.
+- Track member blockers from replies and onboarding conversations.
 - Convert repeated blockers into template and playbook ideas.
 
 ---
