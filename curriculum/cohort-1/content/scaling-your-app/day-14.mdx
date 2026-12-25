@@ -8,7 +8,7 @@ stack: "any"
 status: "draft"
 summary: "Pilot readiness is a decision for a defined audience. Evidence of a working journey cannot compensate for exposed data or an untested recovery path."
 objectives: ["Make the release decision","Produce a release assessment"]
-quiz: [{"q":"Which is stronger evidence for “Make the release decision”?","options":["holding when a critical safeguard fails","releasing because most checks passed"],"answer":0,"explain":"Pilot readiness is a decision for a defined audience. Evidence of a working journey cannot compensate for exposed data or an untested recovery path. The pilot decision follows the evidence and explicitly names unresolved risks."}]
+quiz: [{"q":"Which is stronger evidence for “Make the release decision”?","options":["releasing because most checks passed","holding when a critical safeguard fails"],"answer":1,"explain":"Pilot readiness is a decision for a defined audience. Evidence of a working journey cannot compensate for exposed data or an untested recovery path. The pilot decision follows the evidence and explicitly names unresolved risks."}]
 passScore: 1
 checklist: ["Collect the revision, reviewed pull request, live check, access results, recovery evidence, alert receipt and cost controls.","Have a second person attempt the journey. Record blockers with owners and dates. Restrict scope or hold if critical checks fail.","Deliver the technical portion of the three-minute demo. State who can use the pilot and what would trigger a pause.","The pilot decision follows the evidence and explicitly names unresolved risks"]
 github: false
@@ -37,7 +37,7 @@ Compare releasing because most checks passed with holding when a critical safegu
 
 ## Ask Claude or Codex for help
 
-> Read my sanitised Product Context and relevant evidence. Work on “Make the release decision” only. Collect the revision, reviewed pull request, live check, access results, recovery evidence, alert receipt and cost controls. Have a second person attempt the journey. Record blockers with owners and dates. Restrict scope or hold if critical checks fail. Deliver the technical portion of the three-minute demo. State who can use the pilot and what would trigger a pause. Return a proposed release assessment with these fields — Revision, Audience, Journey, Access, Recovery, Alert, Cost, Blocker, Owner, Due date, Decision. Mark missing observations unknown. Suggest the smallest safe local check. Do not change live systems, contact people, spend money or invent results. Ask before editing files.
+> Read my sanitised Product Context and relevant evidence. Work on “Make the release decision” only. Collect the revision, reviewed pull request, live check, access results, recovery evidence, alert receipt and cost controls. Have a second person attempt the journey. Record blockers with owners and dates. Restrict scope or hold if critical checks fail. Deliver the technical portion of the three-minute demo. State who can use the pilot and what would trigger a pause. Return a proposed release assessment with these fields — Revision, Reviewed PR, Independent check, Audience, Journey, Access, Recovery, Alert, Cost, Blocker, Owner, Due date, Decision. Mark missing observations unknown. Suggest the smallest safe local check. Do not change live systems, contact people, spend money or invent results. Ask before editing files.
 
 ## Check your work
 

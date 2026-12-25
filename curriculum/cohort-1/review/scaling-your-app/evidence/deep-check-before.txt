@@ -1,0 +1,21 @@
+day-03 · wording: article or casing slip, e.g. "a agent", "ci review"
+day-05 · wording: article or casing slip, e.g. "a agent", "ci review"
+day-06 · wording: article or casing slip, e.g. "a agent", "ci review"
+day-00 · narration script wording: article or casing slip in scripts/scaling-your-app.md
+day-00 · quiz answers do not alternate 1,0,1,0 and no position runs 4 times: answers 10101010101010 alternate
+day-09 · dependency: Day 9 needs the Day 8 go/hold decision: day-09 does not say "Day 8 release decision is go"
+day-13 · dependency: Day 13 protects the quota Day 12 names: day-13 does not say "Day 12 limiting quota"
+day-14 · dependency: Day 14 collects Delivery, Protection, Recovery and Operations evidence (assessment.md): day-14 worksheet has no "Reviewed PR" column
+day-01 · has an AI-feature alternative: The expression evaluated to a falsy value:
+day-02 · has an AI-feature alternative: The expression evaluated to a falsy value:
+day-04 · has an AI-feature alternative: The expression evaluated to a falsy value:
+day-05 · has an AI-feature alternative: The expression evaluated to a falsy value:
+day-07 · has an AI-feature alternative: The expression evaluated to a falsy value:
+day-10 · has an AI-feature alternative: The expression evaluated to a falsy value:
+day-12 · has an AI-feature alternative: The expression evaluated to a falsy value:
+day-13 · has an AI-feature alternative: The expression evaluated to a falsy value:
+day-10 · has a static-site alternative: The expression evaluated to a falsy value:
+day-04 · has a signed-in or role alternative: The expression evaluated to a falsy value:
+day-01 · Median formula returns the middle of three runs and stays blank when empty: no formula in row 2
+
+19 deep check failure(s)

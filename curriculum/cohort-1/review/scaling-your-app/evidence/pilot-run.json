@@ -1,0 +1,59 @@
+{
+  "ran_at": "2026-12-25T19:44:48.649Z",
+  "node": "v22.23.1",
+  "platform": "darwin/arm64",
+  "note": "local simulation on a disposable app with synthetic data",
+  "day01_baseline": {
+    "runs_ms": [
+      73.9,
+      68.5,
+      68.1
+    ],
+    "median_ms": 68.5
+  },
+  "day07_clinic": {
+    "steps": [
+      {
+        "step": "validate",
+        "ms": 0.1
+      },
+      {
+        "step": "write",
+        "ms": 0.2
+      },
+      {
+        "step": "confirm",
+        "ms": 62.1
+      }
+    ],
+    "slowest_step": "confirm",
+    "slowest_ms": 62.1,
+    "journey_ms": 73.9,
+    "share_of_journey": 0.84,
+    "expected_slowest": "confirm",
+    "identified_correctly": true
+  },
+  "day04_negative_control": {
+    "passes_before": true,
+    "fails_on_wrong_expected_value": true,
+    "passes_after_restore": true
+  },
+  "day08_recovery": {
+    "data_still_wrong_after_code_rollback": true,
+    "sample_after_restore": "Call the supplier",
+    "restore_verified": true,
+    "elapsed_ms": 0.5
+  },
+  "day11_alert": {
+    "test_event_received": true,
+    "receipt_latency_ms": 2,
+    "pilot_median_ms": 67.3,
+    "target_ms": 500,
+    "within_target": true,
+    "limit": "a local webhook sink stands in for the recipient; delivery through a real uptime or error provider is NOT verified here"
+  },
+  "deep_check": {
+    "passed": true,
+    "output": "Deep check passed: 14 lessons, worksheets, prompts, narration, dependencies, alternatives, calculator"
+  }
+}
