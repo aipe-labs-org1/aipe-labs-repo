@@ -1,15 +1,15 @@
 {
-  "ran_at": "2026-12-25T19:44:48.649Z",
+  "ran_at": "2026-12-25T20:00:31.850Z",
   "node": "v22.23.1",
   "platform": "darwin/arm64",
   "note": "local simulation on a disposable app with synthetic data",
   "day01_baseline": {
     "runs_ms": [
-      73.9,
-      68.5,
-      68.1
+      72.8,
+      67.1,
+      67.9
     ],
-    "median_ms": 68.5
+    "median_ms": 67.9
   },
   "day07_clinic": {
     "steps": [
@@ -19,16 +19,16 @@
       },
       {
         "step": "write",
-        "ms": 0.2
+        "ms": 0.3
       },
       {
         "step": "confirm",
-        "ms": 62.1
+        "ms": 61.1
       }
     ],
     "slowest_step": "confirm",
-    "slowest_ms": 62.1,
-    "journey_ms": 73.9,
+    "slowest_ms": 61.1,
+    "journey_ms": 72.8,
     "share_of_journey": 0.84,
     "expected_slowest": "confirm",
     "identified_correctly": true
@@ -47,7 +47,7 @@
   "day11_alert": {
     "test_event_received": true,
     "receipt_latency_ms": 2,
-    "pilot_median_ms": 67.3,
+    "pilot_median_ms": 66.5,
     "target_ms": 500,
     "within_target": true,
     "limit": "a local webhook sink stands in for the recipient; delivery through a real uptime or error provider is NOT verified here"

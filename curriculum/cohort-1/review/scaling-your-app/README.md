@@ -60,14 +60,17 @@ Source rule: Notion day *n* (15–42) → course day ⌈(n−14)/2⌉, `order` 1
 - **Broken hand-offs between days** (Days 8→9, 12→13, 14↔`assessment.md`): worksheets lacked the field the next day or the rubric relies on.
 - **Missing alternative** for AI-feature apps (all 14 lessons were silent).
 - **Worksheet**: median not a formula; calculator floating point.
-- **Quiz**: the correct option alternated 1,0,1,0 on all 14 days, so it was guessable; positions varied on 7 days. (Correct answers re-checked: all 14 were right.)
+- **Quiz**: one question per day at `passScore: 1`, with the correct option alternating 1,0,1,0 on all 14 days (guessable). Now five questions per day (the original plus four written from the lesson text) at the LMS default `passScore: 0.8`, answers spread across positions. The original 14 answers were re-checked and were right.
 - **Wording**: "a agent", "a access", "ci".
+
+## Decisions
+
+- **File naming: keep `day-NN.mdx`.** Member progress (`step_progress.lesson_slug`) and `cohort-1-path.json` key on `course/slug`, and the slug is the filename. Existing courses use long title-derived slugs, so retitling a lesson changes its id and orphans progress. `day-NN` ids stay stable, the LMS reads the day from front matter, and `check.mjs` and `mapping.json` already rely on them. The path should reference `scaling-your-app/day-NN`.
 
 ## Left for reviewers (not changed)
 
-1. **One-question quizzes.** Every other LMS course has five questions and passes at 80%. Here `passScore: 1` on a single question means one miss fails the day, and the stems are the same template. Decide whether to expand before LMS #16; left as supplied because it is a design choice, not an error.
-2. **Timing.** Run Days 2, 4, 5, 6, 8, 11, 12 and 14 with a real learner (the 22–25 minute ones first) and cut or split what overruns. Record minutes in the Reviewer record.
-3. **Real alert and second-person checks** (Days 7, 11, 14), and the live-pilot checks on Day 9.
-4. **LMS import naming.** Files are `day-NN.mdx`; the LMS convention is `<n>-<slug>.mdx`. It loads because `day:` is in front matter and `content:check` passes, but lesson ids will read `scaling-your-app/day-01`. Confirm that is what `cohort-1-path.json` should reference.
-5. **Marketing your App** was out of scope for #92 and is untouched.
-6. **Currency in the calculator example** is GBP ("Illustrative only"); the cohort is India-only. Harmless, but a reviewer may prefer INR.
+1. **Timing.** Run Days 2, 4, 5, 6, 8, 11, 12 and 14 with a real learner (the 22–25 minute ones first) and cut or split what overruns. Record minutes in the Reviewer record.
+2. **Real alert and second-person checks** (Days 7, 11, 14), and the live-pilot checks on Day 9.
+3. **Marketing your App** was out of scope for #92 and is untouched. If it has the same one-question quizzes, give it the same five-question treatment.
+4. **Review the new quiz questions.** The 56 added questions were written from each lesson's text (the original 14 are unchanged) and need a human read before `ready`, like every other Claude-written quiz.
+5. **Currency in the calculator example** is GBP ("Illustrative only"); the cohort is India-only. Harmless, but a reviewer may prefer INR.

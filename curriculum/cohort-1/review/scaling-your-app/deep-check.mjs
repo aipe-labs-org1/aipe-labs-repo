@@ -65,14 +65,20 @@ for (const r of map) {
     assert.ok(body.includes(`**Done when** — ${meta.checklist[3]}`))
   })
   check(d, 'wording', () => assert.ok(!SLIPS.test(raw), 'article or casing slip, e.g. "a agent", "ci review"'))
-  check(d, 'quiz answer is valid', () => meta.quiz.forEach(q => assert.ok(q.options[q.answer] && q.options.length >= 2 && q.explain)))
+  check(d, 'quiz: five distinct questions, valid answers, explanations, pass at 80% (LMS norm)', () => {
+    assert.equal(meta.quiz.length, 5, `${meta.quiz.length} questions`)
+    assert.equal(meta.passScore, 0.8)
+    assert.equal(new Set(meta.quiz.map(q => q.q)).size, 5, 'duplicate question')
+    meta.quiz.forEach(q => { assert.ok(q.options[q.answer] && q.explain, q.q); assert.equal(new Set(q.options).size, q.options.length, `duplicate option in "${q.q}"`) })
+    const a = meta.quiz.map(q => q.answer)
+    assert.ok(new Set(a).size >= 3 && !a.some((v, i) => i > 1 && v === a[i - 1] && v === a[i - 2]), `answer positions ${a.join('')} are guessable`)
+  })
 }
 
 check(0, 'narration script wording', () => assert.ok(!SLIPS.test(script), 'article or casing slip in scripts/scaling-your-app.md'))
-check(0, 'quiz answers do not alternate 1,0,1,0 and no position runs 4 times', () => {
-  const a = map.map(r => lessons[r.day].meta.quiz[0].answer)
-  assert.ok(!a.every((v, i) => i === 0 || v !== a[i - 1]), `answers ${a.join('')} alternate`)
-  assert.ok(!/0000|1111/.test(a.join('')), `answers ${a.join('')} repeat`)
+check(0, 'correct answers are spread across positions (no slot above 40% of all 70 answers)', () => {
+  const all = map.flatMap(r => lessons[r.day].meta.quiz.map(q => q.answer))
+  for (const v of new Set(all)) assert.ok(all.filter(x => x === v).length / all.length <= 0.4, `position ${v} holds too many answers`)
 })
 
 // Milestone dependencies: a later day relies on something an earlier worksheet must actually record.
