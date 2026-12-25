@@ -1,0 +1,389 @@
+[
+  {
+    "day": 1,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-01",
+    "title": "Measure one journey",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      15
+    ],
+    "cohort": "Pick your agent and run your app",
+    "gate": false,
+    "asset": "day-01.csv"
+  },
+  {
+    "day": 2,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-02",
+    "title": "Follow the data",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      40
+    ],
+    "cohort": "One user, one journey, a set of issues",
+    "gate": false,
+    "asset": "day-02.csv"
+  },
+  {
+    "day": 3,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-03",
+    "title": "Set agent boundaries",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      26
+    ],
+    "cohort": "Repository instructions and your first issue",
+    "gate": false,
+    "asset": "day-03.csv"
+  },
+  {
+    "day": 4,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-04",
+    "title": "Prove the core behaviour",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      22
+    ],
+    "cohort": "Finish the core journey and test it",
+    "gate": false,
+    "asset": "day-04.csv"
+  },
+  {
+    "day": 5,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-05",
+    "title": "Check access and secrets",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      24,
+      25
+    ],
+    "cohort": "Security and data check",
+    "gate": false,
+    "asset": "day-05.csv"
+  },
+  {
+    "day": 6,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-06",
+    "title": "Make quality checks repeatable",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      23
+    ],
+    "cohort": "Pull request, CI and a preview",
+    "gate": false,
+    "asset": "day-06.csv"
+  },
+  {
+    "day": 7,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-07",
+    "title": "Find the slowest step",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      15,
+      30
+    ],
+    "cohort": "Build clinic demo",
+    "gate": true,
+    "asset": "day-07.csv"
+  },
+  {
+    "day": 8,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-08",
+    "title": "Plan recovery before release",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      37,
+      38,
+      39
+    ],
+    "cohort": "Deployment config and a rollback plan",
+    "gate": false,
+    "asset": "day-08.csv"
+  },
+  {
+    "day": 9,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-09",
+    "title": "Verify the live pilot",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      37
+    ],
+    "cohort": "Deploy the pilot",
+    "gate": false,
+    "asset": "day-09.csv"
+  },
+  {
+    "day": 10,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-10",
+    "title": "Recover from a failed action",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      18,
+      28
+    ],
+    "cohort": "Rehearse the journey and the failures",
+    "gate": false,
+    "asset": "day-10.csv"
+  },
+  {
+    "day": 11,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-11",
+    "title": "Receive an alert and measure speed",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      21,
+      27
+    ],
+    "cohort": "One alert and a baseline",
+    "gate": false,
+    "asset": "day-11.csv"
+  },
+  {
+    "day": 12,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-12",
+    "title": "Estimate pilot costs",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      35
+    ],
+    "cohort": "A page that asks for the first users",
+    "gate": false,
+    "asset": "day-12.csv"
+  },
+  {
+    "day": 13,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-13",
+    "title": "Bound usage before outreach",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      33,
+      35
+    ],
+    "cohort": "One acquisition experiment",
+    "gate": false,
+    "asset": "day-13.csv"
+  },
+  {
+    "day": 14,
+    "track": "scaling-your-app",
+    "lesson": "scaling-your-app/day-14",
+    "title": "Make the release decision",
+    "source": "Full Stack Developer & Engineer",
+    "sourceDays": [
+      42
+    ],
+    "cohort": "Submit and demo your pilot",
+    "gate": true,
+    "asset": "day-14.csv"
+  },
+  {
+    "day": 1,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-01",
+    "title": "Describe the problem",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      1,
+      2
+    ],
+    "cohort": "Pick your agent and run your app",
+    "gate": false,
+    "asset": "day-01.csv"
+  },
+  {
+    "day": 2,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-02",
+    "title": "Choose a reachable first user",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      2,
+      15
+    ],
+    "cohort": "One user, one journey, a set of issues",
+    "gate": false,
+    "asset": "day-02.csv"
+  },
+  {
+    "day": 3,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-03",
+    "title": "Understand the alternatives",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      8,
+      9
+    ],
+    "cohort": "Repository instructions and your first issue",
+    "gate": false,
+    "asset": "day-03.csv"
+  },
+  {
+    "day": 4,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-04",
+    "title": "State the value clearly",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      3,
+      4
+    ],
+    "cohort": "Finish the core journey and test it",
+    "gate": false,
+    "asset": "day-04.csv"
+  },
+  {
+    "day": 5,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-05",
+    "title": "Test the pain assumption",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      12,
+      32
+    ],
+    "cohort": "Security and data check",
+    "gate": false,
+    "asset": "day-05.csv"
+  },
+  {
+    "day": 6,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-06",
+    "title": "Design a pilot offer",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      4,
+      5,
+      10
+    ],
+    "cohort": "Pull request, CI and a preview",
+    "gate": false,
+    "asset": "day-06.csv"
+  },
+  {
+    "day": 7,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-07",
+    "title": "Observe the clinic demo",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      33
+    ],
+    "cohort": "Build clinic demo",
+    "gate": true,
+    "asset": "day-07.csv"
+  },
+  {
+    "day": 8,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-08",
+    "title": "Draft the launch page",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      16,
+      20
+    ],
+    "cohort": "Deployment config and a rollback plan",
+    "gate": false,
+    "asset": "day-08.csv"
+  },
+  {
+    "day": 9,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-09",
+    "title": "Show the product working",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      18,
+      23
+    ],
+    "cohort": "Deploy the pilot",
+    "gate": false,
+    "asset": "day-09.csv"
+  },
+  {
+    "day": 10,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-10",
+    "title": "Choose one acquisition channel",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      17,
+      30
+    ],
+    "cohort": "Rehearse the journey and the failures",
+    "gate": false,
+    "asset": "day-10.csv"
+  },
+  {
+    "day": 11,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-11",
+    "title": "Prepare launch communications",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      18,
+      19,
+      23,
+      27
+    ],
+    "cohort": "One alert and a baseline",
+    "gate": false,
+    "asset": "day-11.csv"
+  },
+  {
+    "day": 12,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-12",
+    "title": "Publish and verify conversion",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      20,
+      53
+    ],
+    "cohort": "A page that asks for the first users",
+    "gate": false,
+    "asset": "day-12.csv"
+  },
+  {
+    "day": 13,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-13",
+    "title": "Run the first experiment",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      26,
+      79
+    ],
+    "cohort": "One acquisition experiment",
+    "gate": false,
+    "asset": "day-13.csv"
+  },
+  {
+    "day": 14,
+    "track": "marketing-your-app",
+    "lesson": "marketing-your-app/day-14",
+    "title": "Decide the next 30 days",
+    "source": "90-Day Company Operator",
+    "sourceDays": [
+      21,
+      28
+    ],
+    "cohort": "Submit and demo your pilot",
+    "gate": true,
+    "asset": "day-14.csv"
+  }
+]
