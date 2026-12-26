@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "deny": ["Read(./.env)", "Read(./.env.*)", "Read(./secrets/**)"]
+  },
+  "hooks": {
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "mkdir -p .claude && echo \"$(date -u +%Y-%m-%dT%H:%M:%SZ) subagent finished\" >> .claude/demo-log.txt"
+          }
+        ]
+      }
+    ]
+  }
+}
