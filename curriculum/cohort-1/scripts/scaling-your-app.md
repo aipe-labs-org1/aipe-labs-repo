@@ -6,7 +6,7 @@ Use a disposable demo app and synthetic data. Record each screen action live. Pa
 
 **Opening** “A baseline gives a later change something fair to beat. A local measurement describes your device, not production capacity. Today we’ll use the same product we’re building in the cohort.”
 
-**Screen 1 · Show the starting state.** “Choose one visible action and define its start and finish. If only a starter exists, time first usable render.”
+**Screen 1 · Show the starting state.** “Choose one visible action and define its start and finish. If only a starter exists, time first usable render. For an AI feature fix the input and time the model call separately.”
 
 **Screen 2 · Demonstrate on the app.** “Run it three times with the same fixture and browser. Sort the timings and take the middle value.”
 
@@ -20,7 +20,7 @@ Use a disposable demo app and synthetic data. Record each screen action live. Pa
 
 **Screen 1 · Show the starting state.** “Use fictional input to trace one action from screen to service and storage. Include third parties.”
 
-**Screen 2 · Demonstrate on the app.** “Mark the purpose, reader and deletion point for each field. For a static page trace the hosting request.”
+**Screen 2 · Demonstrate on the app.** “Mark the purpose, reader and deletion point for each field. For a static page trace the hosting request. For an AI feature list the model provider as a destination.”
 
 **Screen 3 · Show the result and fill the data inventory.** “Remove one unnecessary field from the plan or justify every retained field. Link a follow-up issue for any unknown.”
 
@@ -44,7 +44,7 @@ Use a disposable demo app and synthetic data. Record each screen action live. Pa
 
 **Screen 1 · Show the starting state.** “Write a concrete starting state, action and expected outcome for the main journey.”
 
-**Screen 2 · Demonstrate on the app.** “Add one automated test using the existing runner and synthetic data. Assert the visible result or persisted state.”
+**Screen 2 · Demonstrate on the app.** “Add one automated test using the existing runner and synthetic data. Assert the visible result or persisted state. For a model-backed step stub the reply and assert its structure. For a signed-in app use a seeded test user.”
 
 **Screen 3 · Show the result and fill the behaviour test record.** “Temporarily change only the expected value locally. Confirm failure, restore it and show a passing run.”
 
@@ -56,7 +56,7 @@ Use a disposable demo app and synthetic data. Record each screen action live. Pa
 
 **Screen 1 · Show the starting state.** “Classify configuration by public or private status using names only. Review the client build configuration.”
 
-**Screen 2 · Demonstrate on the app.** “With synthetic test identities, check one allowed and one disallowed action in your own test environment. For a public site verify editing requires owner access.”
+**Screen 2 · Demonstrate on the app.** “With synthetic test identities, check one allowed and one disallowed action in your own test environment. For a public site verify editing requires owner access. For an AI feature confirm an anonymous request cannot spend the provider key.”
 
 **Screen 3 · Show the result and fill the access checklist.** “Document results and block release on unintended access. If a credential was exposed, revoke and replace it before proceeding.”
 
@@ -70,7 +70,7 @@ Use a disposable demo app and synthetic data. Record each screen action live. Pa
 
 **Screen 2 · Demonstrate on the app.** “Use the existing pull request workflow or add the smallest compatible job with read-only permissions and test configuration.”
 
-**Screen 3 · Show the result and fill the ci review sheet.** “Link the run to the preview revision. Verify the job actually ran the test and failed steps cannot be silently ignored.”
+**Screen 3 · Show the result and fill the CI review sheet.** “Link the run to the preview revision. Verify the job actually ran the test and failed steps cannot be silently ignored.”
 
 **Close** “Here’s what counts as evidence. The tested revision matches the preview and the core test ran. If local and CI results differ, compare runtime versions, lockfiles and test environment names. Add the result to today’s shared update.”
 
@@ -80,7 +80,7 @@ Use a disposable demo app and synthetic data. Record each screen action live. Pa
 
 **Screen 1 · Show the starting state.** “Repeat your baseline on the preview. Inspect the browser network waterfall or existing timing logs with synthetic data.”
 
-**Screen 2 · Demonstrate on the app.** “Identify the slowest relevant step and compare its duration to the end-to-end time. For a database-backed app check repeated calls.”
+**Screen 2 · Demonstrate on the app.** “Identify the slowest relevant step and compare its duration to the end-to-end time. For a database-backed app check repeated calls. For an AI feature time the model call on its own.”
 
 **Screen 3 · Show the result and fill the clinic performance review.** “At the clinic demonstrate the test and timing, describe one likely cause and create a measured follow-up issue.”
 
@@ -94,7 +94,7 @@ Use a disposable demo app and synthetic data. Record each screen action live. Pa
 
 **Screen 2 · Demonstrate on the app.** “Identify a backup or export and rehearse recovery on a disposable copy. For static sites restore a prior build in preview.”
 
-**Screen 3 · Show the result and fill the recovery runbook.** “Check a sample record or page after recovery. Document who can revert and how to verify success. Flag untested migrations.”
+**Screen 3 · Show the result and fill the recovery runbook.** “Check a sample record or page after recovery. Document who can revert and how to verify success. Flag untested migrations. Record a go or hold decision for the pilot.”
 
 **Close** “Here’s what counts as evidence. A safe rehearsal verifies the recovered state or the release remains blocked. If restoration is unavailable, keep data-changing releases out of the pilot until recovery is verified. Add the result to today’s shared update.”
 
@@ -102,7 +102,7 @@ Use a disposable demo app and synthetic data. Record each screen action live. Pa
 
 **Opening** “A successful build proves compilation. A smoke check confirms the deployed route, configuration and dependencies work together. Today we’ll use the same product we’re building in the cohort.”
 
-**Screen 1 · Show the starting state.** “Confirm the Day 8 release decision and approved pilot URL. Record the deployed revision.”
+**Screen 1 · Show the starting state.** “Confirm the Day 8 release decision is go and name the pilot URL you will test. Record the deployed revision.”
 
 **Screen 2 · Demonstrate on the app.** “Open a clean session as a pilot user. Complete the core action with synthetic input and verify its result.”
 
@@ -114,7 +114,7 @@ Use a disposable demo app and synthetic data. Record each screen action live. Pa
 
 **Opening** “An interrupted request can leave the user unsure whether an action completed. Retrying blindly may create a duplicate. Today we’ll use the same product we’re building in the cohort.”
 
-**Screen 1 · Show the starting state.** “In local or preview mode simulate an offline request or rejected fixture during the main journey.”
+**Screen 1 · Show the starting state.** “In local or preview mode simulate an offline request or rejected fixture during the main journey. For a static site use the form submission. For an AI feature use a model timeout.”
 
 **Screen 2 · Demonstrate on the app.** “Check that the user sees a useful message and retains safe input. Restore connectivity and verify state before retrying.”
 
@@ -140,7 +140,7 @@ Use a disposable demo app and synthetic data. Record each screen action live. Pa
 
 **Screen 1 · Show the starting state.** “List hosting, database, storage and external services actually used. Record currency, price source and date.”
 
-**Screen 2 · Demonstrate on the app.** “For each service subtract the allowance from forecast units with a floor of zero. Multiply by the unit rate and add fixed fees.”
+**Screen 2 · Demonstrate on the app.** “For each service subtract the allowance from forecast units with a floor of zero. Multiply by the unit rate and add fixed fees. For an AI feature use requests or tokens as units.”
 
 **Screen 3 · Show the result and fill the cost calculator.** “Compare expected and double usage. Record the first quota likely to bind and choose a spending threshold.”
 
@@ -150,9 +150,9 @@ Use a disposable demo app and synthetic data. Record each screen action live. Pa
 
 **Opening** “A notification warns you about spending. Only an enforced limit stops further consumption. Protect the resource most likely to exhaust its allowance. Today we’ll use the same product we’re building in the cohort.”
 
-**Screen 1 · Show the starting state.** “Choose the costly or limited action from Day 12. Define a pilot allowance and fallback behaviour.”
+**Screen 1 · Show the starting state.** “Choose the costly or limited action from the Day 12 limiting quota. Define a pilot allowance and fallback behaviour.”
 
-**Screen 2 · Demonstrate on the app.** “Configure a supported quota or application limit. For a static app use a hosting budget notification and a documented manual stop rule if caps are unavailable.”
+**Screen 2 · Demonstrate on the app.** “Configure a supported quota or application limit. For a static app use a hosting budget notification and a documented manual stop rule if caps are unavailable. For an AI feature cap requests per user and per day in your own code.”
 
 **Screen 3 · Show the result and fill the usage control card.** “Check the boundary with a small local test fixture or provider test notification. Record whether protection is automatic or manual.”
 
