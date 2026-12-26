@@ -1,0 +1,27 @@
+# <fill: product name>
+
+<fill: one sentence: who it is for and what it does>
+
+## Commands
+- Install: `<fill: e.g. npm ci>`
+- Dev server: `<fill: e.g. npm run dev>` (port <fill: 3000>)
+- Test: `<fill: e.g. npm test>`
+- Lint: `<fill: e.g. npm run lint>`
+- Build: `<fill: e.g. npm run build>`
+
+## Conventions
+- <fill: language and framework, e.g. TypeScript strict, Next.js App Router>
+- <fill: where things live, e.g. UI in src/components, data access in src/lib>
+- <fill: one naming or style rule you actually enforce>
+- New behaviour gets a test in the same change.
+
+## Boundaries
+- Never read, print or commit `.env` files or secrets. Use names only when talking about configuration.
+- Ask before: installing a dependency, changing the database schema, touching `<fill: path, e.g. src/lib/auth>`, running anything against production.
+- Do not push, deploy or open a pull request unless asked.
+- Make small changes, show the diff, and say which command proves it works.
+
+## Working agreement
+- For anything bigger than a one-line fix: plan first (Shift+Tab to plan mode), then implement.
+- Finish by running the Test and Lint commands above and report the exit status, not a guess.
+- If a check cannot be run, say "not run" and why.

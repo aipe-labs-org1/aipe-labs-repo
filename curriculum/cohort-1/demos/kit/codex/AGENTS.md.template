@@ -1,0 +1,33 @@
+# <fill: product name> — agent instructions
+
+## Scope
+- <fill: one sentence on what this product does and who it is for>
+- In scope for agents: small, reviewable changes to application code, tests and docs.
+- Out of scope: production systems, real user data, billing, and anything not named in the task.
+
+## Architecture
+- <fill: framework and language, e.g. Next.js App Router, TypeScript strict>
+- <fill: where things live, e.g. UI in src/components, route handlers in src/app/api, domain rules in src/lib>
+- <fill: where data is stored today and its limits>
+
+## Working agreement
+- Inspect before editing. For anything bigger than a one-line fix, propose a plan and wait for approval.
+- Keep each change small enough to review in one sitting. Never reformat unrelated files.
+- Say which command proves each claim. If a check was not run, write "not run" and why.
+
+## Quality gates
+- Install: `<fill: e.g. npm ci>`
+- Lint: `<fill: e.g. npm run lint>`
+- Test: `<fill: e.g. npm test>`
+- Build: `<fill: e.g. npm run build>`
+- New behaviour ships with a test in the same change.
+
+## Security and safety
+- Never read, print or commit `.env` files or secrets. Name configuration by key only.
+- Validate all external input on the server. Return safe error messages.
+- Ask before adding a dependency, changing the schema, or touching `<fill: path, e.g. src/lib/auth>`.
+- Do not deploy or run anything against production.
+
+## Git
+- One feature per branch, named `feature/<topic>`. Commit messages say what and why.
+- Do not push, merge or open a pull request unless asked. Never force-push.
