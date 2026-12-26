@@ -1,0 +1,3 @@
+# Product Launch Workbook
+
+Run from this directory with Node 24, @oai/artifact-tool and Python 3 with lxml. Run node build.mjs, python finish.py and python verify.py in that order. Only publish the final AIPE-Labs-Product-Launch-Workbook.xlsx. The base export is intermediate. Keep one copy for the full cohort. data.json contains lesson fields and fictional examples. This workbook supersedes the standalone CSV worksheets for LMS delivery. The LMS is authoritative for submissions.
